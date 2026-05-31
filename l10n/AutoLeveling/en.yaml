@@ -1,0 +1,4 @@
+AutoLeveling: "Auto Leveling"
+Progression: "Progression"
+skillUpsPerAttributePoint: "Skill-ups per attribute point"
+skillUpsPerAttributePointDescription: "How many skill level-ups in a governing attribute's skills are needed to grant +1 to that attribute. Lower = faster growth."
